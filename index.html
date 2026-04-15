@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Character & Word Counter</title>
+   
+</head>
+<body>
+
+<h2>Character and Word Counter</h2>
+
+<textarea id="textInput" placeholder="Type something..."></textarea>
+
+<div class="counter">
+    Characters: <span id="charCount">0</span>
+</div>
+
+<div class="counter">
+    Words: <span id="wordCount">0</span>
+</div>
+
+<script>
+    const textInput = document.getElementById("textInput");
+    const charCount = document.getElementById("charCount");
+    const wordCount = document.getElementById("wordCount");
+
+    textInput.addEventListener("input", function () {
+        let text = textInput.value;
+
+        // Character count
+        charCount.innerText = text.length;
+
+        // Word count
+        let words = text.trim().split(" ");
+        wordCount.innerText = words.length;
+    });
+</script>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+    <head><title>word charatctur ecpunt</title></head>
+    <body>
+        <textarea id = "t" onkeypress="Count()">type</textarea>
+        <p id = "out"></p>
+    </body>
+    <script>
+        function Count()
+        {
+            let text = t.value
+            let charCount = text.length
+            let word = text.split(" ").length
+            out.innerHTML = "Chars :" +charCount+ "Word : "+word
+            
+        }
+    </script>
+</html>
